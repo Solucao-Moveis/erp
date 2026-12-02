@@ -10,6 +10,29 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.03',
+    data: '02/12/2026',
+    titulo: 'BIP: cadastro de Motoristas e Caminhões',
+    resumo: 'O BIP ganhou uma aba para guardar os motoristas de frete e os caminhões, com o tamanho de cada caminhão. Na hora de criar o carregamento é só escolher da lista, e o tamanho do caminhão sai no PDF.',
+    mudancas: [
+      {
+        app: 'BIP: Motoristas e Caminhões',
+        o_que: 'Aba nova no menu do BIP com duas listas: Motoristas (nome, transportadora e telefone) e Caminhões (placa, comprimento, largura e, se quiser, altura). Qualquer pessoa do BIP pode cadastrar e editar.',
+        como: 'No menu, clique em "Motoristas e Caminhões" (no celular fica em "Mais"). Use "Novo motorista" ou "Novo caminhão", preencha e salve. As medidas são em metros e podem ser digitadas com vírgula (11,5). Quem não for mais usado pode ser arquivado; ele sai das sugestões, mas os carregamentos antigos continuam com o nome.',
+      },
+      {
+        app: 'BIP: Escolher motorista e placa no carregamento',
+        o_que: 'No Novo Carregamento, ao editar um carregamento e no Registro de Carregamento, os campos Motorista e Placa mostram o que já está cadastrado.',
+        como: 'Comece a digitar o nome ou a placa e clique na sugestão. Ao escolher a placa, o tamanho do caminhão aparece embaixo do campo. Se o motorista ou o caminhão ainda não existir, clique em "Cadastrar" logo abaixo do campo e salve sem sair da tela.',
+      },
+      {
+        app: 'BIP: Tamanho do caminhão no PDF',
+        o_que: 'O PDF do Registro de Carregamento e o Relatório de Carregamento mostram o tamanho do caminhão ao lado da placa.',
+        como: 'Não precisa fazer nada: se a placa estiver cadastrada com as medidas, o tamanho aparece sozinho no PDF (ex.: AZR0D70, caminhão 11,5 × 2,5 m).',
+      },
+    ],
+  },
+  {
     versao: '7.02',
     data: '10/11/2026',
     titulo: 'Hora a Hora: Metalurgia e Solda lançadas sozinhas pela contagem do CODI',
