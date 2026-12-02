@@ -10,6 +10,29 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.04',
+    data: '02/12/2026',
+    titulo: 'BIP: aba Programação (quanto cabe no caminhão)',
+    resumo: 'A conta de m³ que era feita na planilha agora está no BIP. Dá para simular a carga, ver quanto ocupa do caminhão e, se quiser, já fechar o carregamento dali.',
+    mudancas: [
+      {
+        app: 'BIP: Programação (simular)',
+        o_que: 'Aba nova onde você escolhe os produtos, digita a quantidade de pacotes e o sistema mostra o m³ total e quanto ocupa do caminhão.',
+        como: 'No menu, clique em "Programação". Escolha o caminhão (ou deixe "Só estudo, sem caminhão"), busque o produto pelo código ou nome e digite os pacotes. Embaixo aparecem o m³ total, a barra de ocupação (verde, amarela ou vermelha), quanto sobra e quantos pacotes ainda cabem. Quando o caminhão não tem altura cadastrada, o sistema usa 2,90 m. A simulação fica guardada até você clicar em "Limpar".',
+      },
+      {
+        app: 'BIP: Fechar carregamento pela Programação',
+        o_que: 'A simulação pode virar um carregamento de verdade, sem digitar tudo de novo. É opcional: o Novo Carregamento continua funcionando igual.',
+        como: 'Com o caminhão escolhido e os pacotes preenchidos, clique em "Fechar carregamento". Escolha o motorista, preencha o número do pedido, a data e a cidade e clique em "Criar carregamento". A tela de bipagem abre em seguida.',
+      },
+      {
+        app: 'BIP: Medidas das embalagens',
+        o_que: 'As medidas de cada pacote (altura, largura, comprimento e unidades por pacote) vieram da planilha de cálculo de m³. Os produtos que ainda não têm medida ficam marcados.',
+        como: 'Na Programação, abra "Medidas das embalagens". Marque "Só sem medida" para ver o que falta, clique em "Editar" e preencha as medidas em metros (pode usar vírgula). Na simulação, um produto sem medida aparece com aviso e o link "cadastrar medida".',
+      },
+    ],
+  },
+  {
     versao: '7.03',
     data: '02/12/2026',
     titulo: 'BIP: cadastro de Motoristas e Caminhões',
