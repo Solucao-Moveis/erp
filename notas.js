@@ -10,6 +10,29 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.04',
+    data: '02/12/2026',
+    titulo: 'Desenvolvimento: solicitação não se perde mais',
+    resumo: 'Quem demorava escrevendo uma solicitação recebia um erro na hora de enviar e perdia o texto. Agora o texto fica guardado e a tela explica o que fazer.',
+    mudancas: [
+      {
+        app: 'Desenvolvimento: texto guardado enquanto você escreve',
+        o_que: 'O que você digita em Nova solicitação fica guardado sozinho. Se fechar ou recarregar a página, o texto volta.',
+        como: 'Não precisa fazer nada. Abra Nova solicitação e os campos voltam preenchidos com o que você estava escrevendo. Depois que a solicitação é enviada, o rascunho é apagado.',
+      },
+      {
+        app: 'Desenvolvimento: aviso de login vencido',
+        o_que: 'Se a página ficou aberta muito tempo e o login venceu, aparece o aviso "Sua sessão expirou" no lugar do erro em inglês.',
+        como: 'Quando aparecer o aviso, volte ao SMERP e abra o Desenvolvimento de novo. O texto vai estar lá; é só colar os prints outra vez e clicar em Enviar solicitação.',
+      },
+      {
+        app: 'Desenvolvimento: prints aparecem e textos maiores',
+        o_que: 'As miniaturas dos prints colados agora aparecem certinho (antes ficavam quebradas). Os campos de texto aceitam até 20 mil caracteres.',
+        como: 'Cole o print com Ctrl+V ou arraste a imagem; a miniatura aparece embaixo. Se algum campo passar do limite, a tela avisa qual é antes de enviar.',
+      },
+    ],
+  },
+  {
     versao: '7.00',
     data: '03/11/2026',
     titulo: 'Acidentes e Afastamentos: nova área de Ocorrências Internas',

@@ -74,6 +74,37 @@
 
   function db() { return sb.schema('inovacao'); }
 
+  // Garante sessão válida antes de gravar. Se a aba ficou aberta muito tempo o
+  // token vence; sem sessão o supabase-js manda o pedido como anônimo e o banco
+  // responde "permission denied for function". Tenta renovar; se não der, false.
+  async function sessaoValida() {
+    try {
+      var s = (await sb.auth.getSession()).data.session;
+      if (s && s.expires_at && s.expires_at * 1000 > Date.now() + 30000) return true;
+      var r = await sb.auth.refreshSession();
+      return !!(r.data && r.data.session);
+    } catch (e) { return false; }
+  }
+
+  // Rascunho do formulário: guarda o texto pra não perder nada se a sessão cair.
+  var RASCUNHO_KEY = 'smerp-inovacao-rascunho';
+  var CAMPOS_RASCUNHO = ['dv_titulo', 'dv_oque', 'dv_como', 'dv_final'];
+  function salvarRascunho() {
+    try {
+      var d = {};
+      CAMPOS_RASCUNHO.forEach(function (id) { var el = $(id); if (el) d[id] = el.value; });
+      localStorage.setItem(RASCUNHO_KEY, JSON.stringify(d));
+    } catch (e) { /* storage indisponível */ }
+  }
+  function restaurarRascunho() {
+    try {
+      var d = JSON.parse(localStorage.getItem(RASCUNHO_KEY) || 'null');
+      if (!d) return;
+      CAMPOS_RASCUNHO.forEach(function (id) { var el = $(id); if (el && d[id]) el.value = d[id]; });
+    } catch (e) { /* ignora */ }
+  }
+  function limparRascunho() { try { localStorage.removeItem(RASCUNHO_KEY); } catch (e) { /* ignora */ } }
+
   // ---- SSO: adota a sessão que o Hub mandou no hash (#smerp_sso&at=&rt=) ----
   async function consumeSmerpSso() {
     var hash = window.location.hash;
@@ -175,6 +206,8 @@
 
     pendentes = [];
     renderThumbs();
+    restaurarRascunho();
+    CAMPOS_RASCUNHO.forEach(function (id) { $(id).addEventListener('input', salvarRascunho); });
 
     var drop = $('dvDrop'), fileInput = $('dv_file');
     drop.addEventListener('dragover', function (e) { e.preventDefault(); drop.classList.add('is-drag'); });
@@ -224,11 +257,21 @@
     if (!oque)   { err.textContent = 'Descreva o que você quer.'; err.hidden = false; return; }
     if (!como)   { err.textContent = 'Descreva como você gostaria que funcionasse.'; err.hidden = false; return; }
     if (!final)  { err.textContent = 'Informe a finalidade/objetivo do pedido.'; err.hidden = false; return; }
+    var LIM = 20000, longo = [['O que você quer', oque], ['Como você gostaria que funcionasse', como], ['Finalidade', final]]
+      .filter(function (c) { return c[1].length > LIM; })[0];
+    if (longo) { err.textContent = 'O campo "' + longo[0] + '" tem ' + longo[1].length + ' caracteres; o limite é ' + LIM + '. Resuma o texto antes de enviar.'; err.hidden = false; return; }
 
     btn.disabled = true; var prev = btn.textContent; btn.textContent = 'Enviando…';
     try {
+      salvarRascunho();
+      if (!(await sessaoValida())) {
+        err.innerHTML = 'Sua sessão expirou. O texto ficou salvo: <a href="' + esc(HUB_URL) + '">abra o Desenvolvimento de novo pelo SMERP</a> e envie (os prints precisam ser colados de novo).';
+        err.hidden = false;
+        return;
+      }
       var res = await db().rpc('criar_solicitacao', { p_titulo: titulo, p_o_que_quer: oque, p_como_quer: como, p_finalidade: final });
       if (res.error) throw res.error;
+      limparRascunho();
       var id = res.data && res.data.id;
       if (id && pendentes.length) {
         var anexos = await uploadPendentes(id);
@@ -237,7 +280,9 @@
       renderNovo();
       var okAfter = $('dvOk'); okAfter.textContent = 'Solicitação enviada! Você vai ser avisado a cada atualização.'; okAfter.hidden = false;
     } catch (e2) {
-      err.textContent = (e2 && e2.message) || 'Não foi possível enviar.'; err.hidden = false;
+      var msg = (e2 && e2.message) || 'Não foi possível enviar.';
+      if (/permission denied|JWT/i.test(msg)) msg = 'Sua sessão expirou. O texto ficou salvo: volte ao SMERP, abra o Desenvolvimento de novo e envie.';
+      err.textContent = msg; err.hidden = false;
       console.error('[DEV] criar_solicitacao', e2);
     } finally {
       btn.disabled = false; btn.textContent = prev;
