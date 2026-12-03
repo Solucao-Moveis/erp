@@ -10,6 +10,29 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.05',
+    data: '03/12/2026',
+    titulo: 'Segurança: novos pontos a partir de novembro e líder de cada mês',
+    resumo: 'Na Liderança, todos os itens passam a valer 10 pontos a partir de novembro/2026. O item da CIPA mudou de nome. O painel agora mostra o líder de cada mês, então trocar o líder não muda mais o histórico.',
+    mudancas: [
+      {
+        app: 'Segurança: item da CIPA com nome novo',
+        o_que: 'O item "Liberação dos CIPISTAS para atividades da CIPA" agora se chama "Participação e liberação da equipe para ações de SST", porque nem toda equipe tem CIPISTA e há outras ações para avaliar.',
+        como: 'Nada muda no uso: o item continua no mesmo lugar do Lançamento, só com o nome novo.',
+      },
+      {
+        app: 'Segurança: pontos da Liderança a partir de novembro/2026',
+        o_que: 'A partir de novembro/2026, o item de participação nas ações de SST passa de 5 para 10 pontos e o Cumprimento dos Planos de Ação passa de 15 para 10. A Liderança continua somando 60. Os meses até outubro mantêm os pontos antigos, então as notas já lançadas não mudam.',
+        como: 'No Lançamento, ao escolher o mês, cada item já mostra quantos pontos vale naquele mês, e a nota ao vivo segue a regra do mês escolhido. Na página do setor, os critérios também mostram os pontos do mês avaliado.',
+      },
+      {
+        app: 'Segurança: líder de cada mês no painel',
+        o_que: 'O painel mostra o líder que estava no setor em cada mês, e não mais o líder atual em todos os meses. A Marcenaria passa a ter DANIEL RADMANN CUNHA como líder a partir de novembro/2026.',
+        como: 'Ao trocar o líder na aba Líderes, os novos lançamentos já vêm com o nome novo, e os meses anteriores continuam com o líder da época. No modo trimestre, aparece o líder do mês mais recente avaliado.',
+      },
+    ],
+  },
+  {
     versao: '7.04',
     data: '02/12/2026',
     titulo: 'BIP: aba Programação (quanto cabe no caminhão)',
