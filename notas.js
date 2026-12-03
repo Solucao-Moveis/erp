@@ -10,6 +10,19 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.06',
+    data: '03/12/2026',
+    titulo: 'BIP: cadastrar produto novo na Programação e excluir cadastros',
+    mudancas: [
+      { o_que: 'Ao cadastrar a medida de uma embalagem, agora dá pra criar um produto que ainda não existe no BIP.',
+        como: 'Em Programação, aba Medidas das embalagens, clique em "Nova medida", depois no campo Produto clique em "Cadastrar produto novo" e digite o código e a descrição.' },
+      { o_que: 'Na simulação, se o código buscado não existir, dá pra cadastrar na hora e ele já entra na conta.',
+        como: 'Digite o código na busca da simulação. Se não aparecer, clique em "Não achou? Cadastrar", preencha a medida e salve.' },
+      { o_que: 'Medidas, motoristas e caminhões agora podem ser excluídos, além de arquivados.',
+        como: 'No cartão do item, clique em "Excluir" e confirme. Os carregamentos antigos continuam com o nome e a placa.' }
+    ]
+  },
+  {
     versao: '7.05',
     data: '03/12/2026',
     titulo: 'Segurança: novos pontos a partir de novembro e líder de cada mês',
