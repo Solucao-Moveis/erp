@@ -10,6 +10,78 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.08',
+    data: '04/12/2026',
+    titulo: 'Manutenção: indicadores por técnico',
+    mudancas: [
+      { o_que: 'Os Indicadores da Manutenção ganharam a aba "Por Técnico", que mostra o tempo médio de reparo (MTTR) de cada técnico.',
+        como: 'Em Indicadores, clique em "Por Técnico" (ao lado de Geral e Por Setor). Escolha o período, o setor e o técnico, ou deixe "Todos" para ver o ranking da equipe.' },
+      { o_que: 'A tela mostra quem é o técnico mais rápido, quantas OS foram analisadas, a meta de MTTR, o ranking e a evolução mês a mês de cada técnico contra a média da equipe.',
+        como: 'Só entram OS que pararam a máquina e já foram fechadas, a mesma regra da aba Geral. Para aparecer como mais rápido, o técnico precisa de pelo menos 3 OS no período. O PCM não entra no ranking.' },
+      { o_que: 'As OS fechadas sem técnico aparecem numa linha "Sem técnico" e num aviso amarelo.',
+        como: 'Abra essas OS em Ordens de Serviço e preencha o técnico para elas passarem a contar no MTTR dele.' }
+    ]
+  },
+  {
+    versao: '7.07',
+    data: '03/12/2026',
+    titulo: 'BIP: cadastrar produto novo na Programação e excluir cadastros',
+    mudancas: [
+      { o_que: 'Ao cadastrar a medida de uma embalagem, agora dá pra criar um produto que ainda não existe no BIP.',
+        como: 'Em Programação, aba Medidas das embalagens, clique em "Nova medida", depois no campo Produto clique em "Cadastrar produto novo" e digite o código e a descrição.' },
+      { o_que: 'Na simulação, se o código buscado não existir, dá pra cadastrar na hora e ele já entra na conta.',
+        como: 'Digite o código na busca da simulação. Se não aparecer, clique em "Não achou? Cadastrar", preencha a medida e salve.' },
+      { o_que: 'Medidas, motoristas e caminhões agora podem ser excluídos, além de arquivados.',
+        como: 'No cartão do item, clique em "Excluir" e confirme. Os carregamentos antigos continuam com o nome e a placa.' }
+    ]
+  },
+  {
+    versao: '7.06',
+    data: '03/12/2026',
+    titulo: 'Segurança: novos pontos a partir de novembro e líder de cada mês',
+    resumo: 'Na Liderança, todos os itens passam a valer 10 pontos a partir de novembro/2026. O item da CIPA mudou de nome. O painel agora mostra o líder de cada mês, então trocar o líder não muda mais o histórico.',
+    mudancas: [
+      {
+        app: 'Segurança: item da CIPA com nome novo',
+        o_que: 'O item "Liberação dos CIPISTAS para atividades da CIPA" agora se chama "Participação e liberação da equipe para ações de SST", porque nem toda equipe tem CIPISTA e há outras ações para avaliar.',
+        como: 'Nada muda no uso: o item continua no mesmo lugar do Lançamento, só com o nome novo.',
+      },
+      {
+        app: 'Segurança: pontos da Liderança a partir de novembro/2026',
+        o_que: 'A partir de novembro/2026, o item de participação nas ações de SST passa de 5 para 10 pontos e o Cumprimento dos Planos de Ação passa de 15 para 10. A Liderança continua somando 60. Os meses até outubro mantêm os pontos antigos, então as notas já lançadas não mudam.',
+        como: 'No Lançamento, ao escolher o mês, cada item já mostra quantos pontos vale naquele mês, e a nota ao vivo segue a regra do mês escolhido. Na página do setor, os critérios também mostram os pontos do mês avaliado.',
+      },
+      {
+        app: 'Segurança: líder de cada mês no painel',
+        o_que: 'O painel mostra o líder que estava no setor em cada mês, e não mais o líder atual em todos os meses. A Marcenaria passa a ter DANIEL RADMANN CUNHA como líder a partir de novembro/2026.',
+        como: 'Ao trocar o líder na aba Líderes, os novos lançamentos já vêm com o nome novo, e os meses anteriores continuam com o líder da época. No modo trimestre, aparece o líder do mês mais recente avaliado.',
+      },
+    ],
+  },
+  {
+    versao: '7.05',
+    data: '02/12/2026',
+    titulo: 'BIP: aba Programação (quanto cabe no caminhão)',
+    resumo: 'A conta de m³ que era feita na planilha agora está no BIP. Dá para simular a carga, ver quanto ocupa do caminhão e, se quiser, já fechar o carregamento dali.',
+    mudancas: [
+      {
+        app: 'BIP: Programação (simular)',
+        o_que: 'Aba nova onde você escolhe os produtos, digita a quantidade de pacotes e o sistema mostra o m³ total e quanto ocupa do caminhão.',
+        como: 'No menu, clique em "Programação". Escolha o caminhão (ou deixe "Só estudo, sem caminhão"), busque o produto pelo código ou nome e digite os pacotes. Embaixo aparecem o m³ total, a barra de ocupação (verde, amarela ou vermelha), quanto sobra e quantos pacotes ainda cabem. Quando o caminhão não tem altura cadastrada, o sistema usa 2,90 m. A simulação fica guardada até você clicar em "Limpar".',
+      },
+      {
+        app: 'BIP: Fechar carregamento pela Programação',
+        o_que: 'A simulação pode virar um carregamento de verdade, sem digitar tudo de novo. É opcional: o Novo Carregamento continua funcionando igual.',
+        como: 'Com o caminhão escolhido e os pacotes preenchidos, clique em "Fechar carregamento". Escolha o motorista, preencha o número do pedido, a data e a cidade e clique em "Criar carregamento". A tela de bipagem abre em seguida.',
+      },
+      {
+        app: 'BIP: Medidas das embalagens',
+        o_que: 'As medidas de cada pacote (altura, largura, comprimento e unidades por pacote) vieram da planilha de cálculo de m³. Os produtos que ainda não têm medida ficam marcados.',
+        como: 'Na Programação, abra "Medidas das embalagens". Marque "Só sem medida" para ver o que falta, clique em "Editar" e preencha as medidas em metros (pode usar vírgula). Na simulação, um produto sem medida aparece com aviso e o link "cadastrar medida".',
+      },
+    ],
+  },
+  {
     versao: '7.04',
     data: '02/12/2026',
     titulo: 'Desenvolvimento: solicitação não se perde mais',
@@ -29,6 +101,57 @@ window.SMERP_NOTAS = [
         app: 'Desenvolvimento: prints aparecem e textos maiores',
         o_que: 'As miniaturas dos prints colados agora aparecem certinho (antes ficavam quebradas). Os campos de texto aceitam até 20 mil caracteres.',
         como: 'Cole o print com Ctrl+V ou arraste a imagem; a miniatura aparece embaixo. Se algum campo passar do limite, a tela avisa qual é antes de enviar.',
+      },
+    ],
+  },
+  {
+    versao: '7.03',
+    data: '02/12/2026',
+    titulo: 'BIP: cadastro de Motoristas e Caminhões',
+    resumo: 'O BIP ganhou uma aba para guardar os motoristas de frete e os caminhões, com o tamanho de cada caminhão. Na hora de criar o carregamento é só escolher da lista, e o tamanho do caminhão sai no PDF.',
+    mudancas: [
+      {
+        app: 'BIP: Motoristas e Caminhões',
+        o_que: 'Aba nova no menu do BIP com duas listas: Motoristas (nome, transportadora e telefone) e Caminhões (placa, comprimento, largura e, se quiser, altura). Qualquer pessoa do BIP pode cadastrar e editar.',
+        como: 'No menu, clique em "Motoristas e Caminhões" (no celular fica em "Mais"). Use "Novo motorista" ou "Novo caminhão", preencha e salve. As medidas são em metros e podem ser digitadas com vírgula (11,5). Quem não for mais usado pode ser arquivado; ele sai das sugestões, mas os carregamentos antigos continuam com o nome.',
+      },
+      {
+        app: 'BIP: Escolher motorista e placa no carregamento',
+        o_que: 'No Novo Carregamento, ao editar um carregamento e no Registro de Carregamento, os campos Motorista e Placa mostram o que já está cadastrado.',
+        como: 'Comece a digitar o nome ou a placa e clique na sugestão. Ao escolher a placa, o tamanho do caminhão aparece embaixo do campo. Se o motorista ou o caminhão ainda não existir, clique em "Cadastrar" logo abaixo do campo e salve sem sair da tela.',
+      },
+      {
+        app: 'BIP: Tamanho do caminhão no PDF',
+        o_que: 'O PDF do Registro de Carregamento e o Relatório de Carregamento mostram o tamanho do caminhão ao lado da placa.',
+        como: 'Não precisa fazer nada: se a placa estiver cadastrada com as medidas, o tamanho aparece sozinho no PDF (ex.: AZR0D70, caminhão 11,5 × 2,5 m).',
+      },
+    ],
+  },
+  {
+    versao: '7.02',
+    data: '10/11/2026',
+    titulo: 'Hora a Hora: Metalurgia e Solda lançadas sozinhas pela contagem do CODI',
+    resumo: 'Na Metalurgia e na Solda, as peças de cada hora agora entram sozinhas no Hora a Hora, direto da contagem do CODI. O líder só lança à mão quando quiser corrigir ou quando a contagem parar.',
+    mudancas: [
+      {
+        app: 'Hora a Hora: Lançamento automático (Solda)',
+        o_que: 'Na Solda, os Box 1 a 7 e o Robô 3 também recebem as peças de cada hora sozinhas, igual ao que o CODI contou. Os Robôs 1 e 2 continuam com lançamento manual.',
+        como: 'Funciona igual à Metalurgia: a hora que veio do CODI aparece com borda azul e a etiqueta "CODI" no Apontamento; para corrigir, digite o número físico na hora.',
+      },
+      {
+        app: 'Hora a Hora: Lançamento automático (Metalurgia)',
+        o_que: 'As máquinas da Metalurgia ligadas ao CODI (K6 151, K6 152, Viterbo, OMP, BLM, Robótica e EMT dobra) recebem as peças de cada hora sozinhas, igual ao que o CODI contou. A TV atualiza junto. A EMT furo continua manual porque não está no CODI.',
+        como: 'Não precisa digitar nada. Na tela de Apontamento, a hora que veio do CODI aparece com borda azul brilhante e a etiqueta "CODI". O que o CODI contar entre 12h e 13h entra na hora 14h. Se aparecer "estorno" com número negativo, é porque alguém corrigiu um apontamento no CODI naquela hora; o total do dia continua certo.',
+      },
+      {
+        app: 'Hora a Hora: Corrigir com a contagem física',
+        o_que: 'O líder pode trocar o número de qualquer hora pela contagem física. A partir daí o CODI não mexe mais naquela hora.',
+        como: 'Digite o número no campo da hora e clique fora. A hora troca a borda azul por um contorno laranja com a etiqueta "MANUAL", mostrando que foi alterada à mão, com o botão "CODI: (número) · usar" embaixo. Clique nesse botão se quiser voltar a usar o número do CODI.',
+      },
+      {
+        app: 'Hora a Hora: Aviso de contagem parada',
+        o_que: 'Se a contagem do CODI parar de chegar por mais de 3 minutos, aparece uma faixa vermelha na TV e na tela de Apontamento do líder. O PCP também vê o aviso se passar de 15 minutos.',
+        como: 'Quando aparecer a faixa, o líder lança as horas à mão no Apontamento. Quando o CODI voltar, a faixa some sozinha e as horas que ficaram vazias são completadas automaticamente; o que o líder lançou fica como está.',
       },
     ],
   },
