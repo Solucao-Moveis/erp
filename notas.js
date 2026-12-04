@@ -10,6 +10,17 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.09',
+    data: '04/12/2026',
+    titulo: 'Manutenção: detalhe de cada técnico nos indicadores',
+    mudancas: [
+      { o_que: 'Na aba "Por Técnico" dos Indicadores, clicar no nome de um técnico abre o detalhe dele logo abaixo.',
+        como: 'Clique na linha do técnico na tabela "Tempo médio de reparo por técnico". Para voltar a ver todos, clique de novo na linha ou em "Voltar para todos".' },
+      { o_que: 'O detalhe mostra as 10 OS mais demoradas do técnico, as máquinas onde ele mais gastou tempo, o tempo dele em cada tipo de falha comparado com a equipe e quantas OS caíram em cada faixa de tempo.',
+        como: 'Clique numa das OS mais demoradas para ver o problema, o diagnóstico, o serviço executado e as peças usadas. Tempo em verde está dentro da meta, em vermelho passou.' }
+    ]
+  },
+  {
     versao: '7.08',
     data: '04/12/2026',
     titulo: 'Manutenção: indicadores por técnico',
