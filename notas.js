@@ -10,6 +10,19 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.07',
+    data: '04/12/2026',
+    titulo: 'Manutenção: indicadores por técnico',
+    mudancas: [
+      { o_que: 'Os Indicadores da Manutenção ganharam a aba "Por Técnico", que mostra o tempo médio de reparo (MTTR) de cada técnico.',
+        como: 'Em Indicadores, clique em "Por Técnico" (ao lado de Geral e Por Setor). Escolha o período, o setor e o técnico, ou deixe "Todos" para ver o ranking da equipe.' },
+      { o_que: 'A tela mostra quem é o técnico mais rápido, quantas OS foram analisadas, a meta de MTTR, o ranking e a evolução mês a mês de cada técnico contra a média da equipe.',
+        como: 'Só entram OS que pararam a máquina e já foram fechadas, a mesma regra da aba Geral. Para aparecer como mais rápido, o técnico precisa de pelo menos 3 OS no período. O PCM não entra no ranking.' },
+      { o_que: 'As OS fechadas sem técnico aparecem numa linha "Sem técnico" e num aviso amarelo.',
+        como: 'Abra essas OS em Ordens de Serviço e preencha o técnico para elas passarem a contar no MTTR dele.' }
+    ]
+  },
+  {
     versao: '7.06',
     data: '03/12/2026',
     titulo: 'BIP: cadastrar produto novo na Programação e excluir cadastros',
