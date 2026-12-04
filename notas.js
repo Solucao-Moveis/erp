@@ -10,6 +10,19 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.10',
+    data: '04/12/2026',
+    titulo: 'Manutenção: criar novas categorias de falha',
+    mudancas: [
+      { o_que: 'Ao fechar uma OS, dá pra criar uma categoria de falha nova quando nenhuma das existentes serve.',
+        como: 'No campo "Categoria da falha", escolha "+ Nova categoria" no fim da lista, digite o nome e clique em "Criar e usar". A categoria já fica marcada na OS. Técnicos de manutenção e admin podem criar.' },
+      { o_que: 'O admin ganhou a tela "Categorias de falha" para renomear ou desativar categorias.',
+        como: 'Em Ordens de Serviço, clique em "Categorias de falha" (ao lado de "Abrir OS"). Mude o nome e clique em Salvar, ou desligue a chave para desativar. A desativada some do menu, mas as OS antigas e os indicadores continuam com ela.' },
+      { o_que: 'As categorias novas entram sozinhas no Pareto de Falhas e no detalhe dos técnicos.',
+        como: 'Não precisa fazer nada. Assim que uma OS for fechada com a categoria nova, ela aparece nos Indicadores.' }
+    ]
+  },
+  {
     versao: '7.09',
     data: '04/12/2026',
     titulo: 'Manutenção: detalhe de cada técnico nos indicadores',
