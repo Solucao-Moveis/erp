@@ -10,6 +10,15 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.08',
+    data: '08/12/2026',
+    titulo: 'Hora a Hora: hora extra não aumenta mais a meta do dia',
+    mudancas: [
+      { o_que: 'Ao ligar a hora extra (até 19h), a meta total de cada máquina continua a mesma que o PCP digitou. Antes ela aumentava sozinha.',
+        como: 'Em Metas Diárias, digite a meta do dia de cada máquina e ligue "Hora extra (até 19h)" se for o caso. O total não muda, só a meta de cada hora fica menor, porque passa a ser dividida até as 19h.' }
+    ]
+  },
+  {
     versao: '7.07',
     data: '04/12/2026',
     titulo: 'Manutenção: indicadores por técnico',
