@@ -126,7 +126,7 @@ create policy "Acoes delete" on teste.acoes_corretivas
 -- A view não é security_invoker (ignora a RLS de rh.colaboradores), então
 -- filtra aqui: só quem lança (editor) enxerga a lista de colaboradores.
 create or replace view teste.colaboradores_rh as
-  select nome, setor, admissao
+  select nome, setor, admissao, funcao  -- funcao: seguranca_acidentes_dez2026.sql
   from rh.colaboradores
   where ativo = true
     and teste.is_editor(auth.uid())

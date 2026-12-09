@@ -10,6 +10,19 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.10',
+    data: '09/12/2026',
+    titulo: 'Segurança: várias ocorrências no mês e função do colaborador',
+    mudancas: [
+      { o_que: 'Em Segurança, agora dá pra lançar até 3 ocorrências excepcionais no mesmo mês, cada uma com a sua descrição.',
+        como: 'No Lançamento, clique em "Adicionar ocorrência", escolha Liderança ou Equipe e marque o que aconteceu. Para mais uma, clique em "Adicionar outra ocorrência" e depois salve.' },
+      { o_que: 'Em Acidentes e Afastamentos, a função do colaborador vem preenchida. Nas ocorrências internas, o cargo também.',
+        como: 'Escolha o nome na lista que aparece ao digitar. Se a função vier vazia ou errada, digite a certa no campo.' },
+      { o_que: 'No RH, o cadastro do colaborador ganhou o campo Função.',
+        como: 'Em Colaboradores, aba Cadastro do Efetivo, clique em "Editar" e preencha a Função. O aviso amarelo mostra quem ainda está sem.' }
+    ]
+  },
+  {
     versao: '7.09',
     data: '09/12/2026',
     titulo: 'BIP: porcentagem dos carregamentos voltou a funcionar',
