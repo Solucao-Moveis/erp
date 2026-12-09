@@ -10,6 +10,17 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.09',
+    data: '09/12/2026',
+    titulo: 'BIP: porcentagem dos carregamentos voltou a funcionar',
+    mudancas: [
+      { o_que: 'A porcentagem e a quantidade de pacotes bipados voltaram a aparecer certas na tela inicial do BIP, que estava mostrando 0%. Nenhum bipe foi perdido.',
+        como: 'Abra o BIP e atualize a página. O cartão do carregamento mostra o andamento sem precisar clicar nele.' },
+      { o_que: 'O relatório Gerencial do BIP também foi corrigido para períodos com muitos carregamentos.',
+        como: 'Em Gerencial, escolha o período normalmente e confira os totais.' }
+    ]
+  },
+  {
     versao: '7.08',
     data: '08/12/2026',
     titulo: 'Hora a Hora: hora extra não aumenta mais a meta do dia',
