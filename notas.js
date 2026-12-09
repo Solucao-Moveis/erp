@@ -10,6 +10,17 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.11',
+    data: '09/12/2026',
+    titulo: 'Hora a Hora: dois setores na mesma TV',
+    mudancas: [
+      { o_que: 'A TV da Montagem agora mostra também a Pintura: Pintura em cima e Montagem embaixo, cada uma com sua meta, atraso e quanto precisa fazer por hora.',
+        como: 'Não precisa mexer na TV, o link continua o mesmo. Linha sem meta e sem lançamento no dia não aparece.' },
+      { o_que: 'Dá pra juntar dois setores em qualquer TV.',
+        como: 'No Hora a Hora, abra "TV do setor" e escolha o segundo setor na TV desejada. O botão de setas troca qual setor fica em cima.' }
+    ]
+  },
+  {
     versao: '7.10',
     data: '04/12/2026',
     titulo: 'Manutenção: criar novas categorias de falha',
