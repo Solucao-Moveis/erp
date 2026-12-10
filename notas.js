@@ -10,6 +10,19 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.11',
+    data: '10/12/2026',
+    titulo: 'Hora a Hora: Marcenaria com Tampo Professor e Mesa Cadeirante',
+    mudancas: [
+      { o_que: 'A Marcenaria agora é dividida em Tampo Professor e Mesa Cadeirante, com cada operação de cada máquina separada. Dá pra lançar os dois no mesmo dia.',
+        como: 'No Apontamento, o líder encontra os dois blocos e lança hora a hora em cada operação. Se a operação não aparecer, clique em "Mostrar operações sem meta".' },
+      { o_que: 'Cada operação da Marcenaria tem a sua própria meta do dia.',
+        como: 'Em Metas, vá até a Marcenaria, preencha a meta das operações que vão rodar e clique em "Salvar metas de Marcenaria".' },
+      { o_que: 'O Dashboard e o relatório em PDF mostram o resultado de cada um separado.',
+        como: 'Abra o Dashboard do Hora a Hora e escolha a área Marcenaria. O total de cada bloco aparece no mapa de calor.' }
+    ]
+  },
+  {
     versao: '7.10',
     data: '04/12/2026',
     titulo: 'Manutenção: criar novas categorias de falha',
