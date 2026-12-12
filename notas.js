@@ -27,7 +27,11 @@ window.SMERP_NOTAS = [
       { o_que: 'Na Montagem, a QTD CLB e os itens são lançados por estação (Cadeira e Mesa), e o setor mostra o total de pessoas.',
         como: 'Em Metas, na Montagem, preencha a QTD CLB e os itens dentro de cada estação, ao lado da meta dela. O total aparece no topo do setor.' },
       { o_que: 'Nova aba Dev Dashboard, ainda em teste, com a produtividade do setor: quanto produziu, quantas vezes bateu a meta, média produzida contra a média da meta, peças por pessoa por hora e números por item.',
-        como: 'No menu do Hora a Hora, abra "Dev Dashboard", escolha o setor e o período (esta semana, semana passada, este mês ou "Escolher datas"). Na Montagem dá pra ver uma estação só. As abas com o selo DEV piscando estão em ajuste e os números podem mudar.' }
+        como: 'No menu do Hora a Hora, abra "Dev Dashboard", escolha o setor e o período (esta semana, semana passada, este mês ou "Escolher datas"). Na Montagem dá pra ver uma estação só. As abas com o selo DEV piscando estão em ajuste e os números podem mudar.' },
+      { o_que: 'No Dev Dashboard, o aviso "Meta fora da realidade" mostra quando a meta está bem acima do que o setor consegue fazer, e sugere uma meta alcançável.',
+        como: 'O aviso aparece sozinho, em amarelo, abaixo dos números do topo, quando a meta foi batida em menos de 30% dos dias e a produção média ficou abaixo de 80% da meta. O dia de hoje aparece como "em andamento" e só entra na conta depois que acaba.' },
+      { o_que: 'No Dev Dashboard, a opção "Todos os setores" compara os setores lado a lado.',
+        como: 'No seletor de setor, escolha "Todos os setores". Cada linha mostra o produzido, a meta, o % da meta, quantas vezes bateu e a situação. Clique num setor para ver o detalhe.' }
     ]
   },
   {
