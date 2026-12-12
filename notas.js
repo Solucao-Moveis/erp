@@ -10,6 +10,15 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.12',
+    data: '12/12/2026',
+    titulo: 'BIP: mesmo produto mais de uma vez na Programação',
+    mudancas: [
+      { o_que: 'Na simulação da Programação, agora dá pra adicionar o mesmo produto mais de uma vez.',
+        como: 'Busque o produto e clique nele de novo: entra uma linha nova, com a quantidade de pacotes dela. Ao fechar o carregamento, as linhas do mesmo produto são somadas num item só.' }
+    ]
+  },
+  {
     versao: '7.11',
     data: '12/12/2026',
     titulo: 'Hora a Hora: pessoas e itens do dia, item no Apontamento, Dev Dashboard e hora das 19h',
