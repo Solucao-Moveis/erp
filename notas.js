@@ -15,7 +15,9 @@ window.SMERP_NOTAS = [
     titulo: 'BIP: mesmo produto mais de uma vez na Programação',
     mudancas: [
       { o_que: 'Na simulação da Programação, agora dá pra adicionar o mesmo produto mais de uma vez.',
-        como: 'Busque o produto e clique nele de novo: entra uma linha nova, com a quantidade de pacotes dela. Ao fechar o carregamento, as linhas do mesmo produto são somadas num item só.' }
+        como: 'Busque o produto e clique nele de novo: entra uma linha nova, com a quantidade de pacotes dela. Ao fechar o carregamento, as linhas do mesmo produto são somadas num item só.' },
+      { o_que: 'Também dá pra mudar a quantidade de unidades da linha, para pacote incompleto. A medida e o m³ não mudam.',
+        como: 'Na linha do produto, digite as unidades certas no campo Und (fica com borda laranja). Para voltar ao normal, clique em "padrão" embaixo do campo. Se mudar os pacotes, as unidades voltam ao padrão.' }
     ]
   },
   {
