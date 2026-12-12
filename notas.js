@@ -24,8 +24,10 @@ window.SMERP_NOTAS = [
         como: 'Na lista de itens, clique em "+ Novo item", digite o código e, se quiser, uma descrição, e clique em "Cadastrar". Se aparecer "Já existe...", clique em "Usar" para escolher o que já existe.' },
       { o_que: 'Nova aba Itens, com a lista de itens cadastrados e quantas vezes cada um foi usado.',
         como: 'No menu do Hora a Hora, abra "Itens". O administrador pode clicar em "Renomear" para corrigir o nome, ou em "Juntar" para passar tudo de um item duplicado para o certo.' },
+      { o_que: 'Na Montagem, a QTD CLB e os itens são lançados por estação (Cadeira e Mesa), e o setor mostra o total de pessoas.',
+        como: 'Em Metas, na Montagem, preencha a QTD CLB e os itens dentro de cada estação, ao lado da meta dela. O total aparece no topo do setor.' },
       { o_que: 'Nova aba Dev Dashboard, ainda em teste, com a produtividade do setor: quanto produziu, quantas vezes bateu a meta, média produzida contra a média da meta, peças por pessoa por hora e números por item.',
-        como: 'No menu do Hora a Hora, abra "Dev Dashboard", escolha o setor e o período (esta semana, semana passada ou este mês). As abas com o selo DEV piscando estão em ajuste e os números podem mudar.' }
+        como: 'No menu do Hora a Hora, abra "Dev Dashboard", escolha o setor e o período (esta semana, semana passada, este mês ou "Escolher datas"). Na Montagem dá pra ver uma estação só. As abas com o selo DEV piscando estão em ajuste e os números podem mudar.' }
     ]
   },
   {
