@@ -304,13 +304,15 @@ const lancado  = new Map();  // "machineId|dia|slot" → qtd já enviada
 /**
  * Hora local do CODI → hora do Hora a Hora (src/lib/time-slots.ts):
  * 7h-8h = slot 0 ... 11h-12h = slot 4; almoço (12h) entra no slot 5 (13h-14h);
- * 13h = 5 ... 17h = 9. O que vier antes das 7h cai no primeiro slot e depois do
- * último (16h na sexta e fim de semana; 17h nos outros dias, limite do banco)
- * cai no último: nenhuma peça fica de fora do total.
+ * 13h = 5 ... 17h = 9, 18h = 10. O que vier antes das 7h cai no primeiro slot e depois do
+ * último (16h na sexta e fim de semana; 18h nos outros dias) cai
+ * no último: nenhuma peça fica de fora do total.
+ * Antes de 10/12/2026 o banco só aceitava até o slot 9: o histórico fica como está.
  */
+const SLOT_19H_DESDE = '2026-12-10';
 function horaParaSlot(dia, hora) {
   const semana = new Date(`${dia}T12:00:00Z`).getUTCDay();
-  const ultimo = semana === 5 || semana === 0 || semana === 6 ? 7 : 9;
+  const ultimo = semana === 5 || semana === 0 || semana === 6 ? 7 : dia >= SLOT_19H_DESDE ? 10 : 9;
   if (hora < 7) return 0;
   if (hora <= 11) return hora - 7;
   if (hora === 12) return 5;
@@ -341,6 +343,8 @@ async function lancar() {
         const s = horaParaSlot(dia, Number(h));
         slots.set(s, (slots.get(s) ?? 0) + q);
       }
+      // Peça nas 19h sem nenhuma às 18h: corrige as 18h que já tenham sido gravadas
+      if (slots.has(10) && !slots.has(9)) slots.set(9, 0);
       for (const [slot, quantidade] of slots) {
         const k = `${m.id}|${dia}|${slot}`;
         if (lancado.get(k) === quantidade) continue;

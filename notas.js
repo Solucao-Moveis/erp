@@ -10,6 +10,21 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.11',
+    data: '12/12/2026',
+    titulo: 'Hora a Hora: pessoas e itens nas Metas, Dev Dashboard e hora das 19h',
+    mudancas: [
+      { o_que: 'Agora dá pra lançar a hora das 19h no Hora a Hora. Antes ela não salvava.',
+        como: 'No Apontamento, preencha a coluna 19h normalmente, como as outras horas. Na Metalurgia, a contagem do CODI já separa as 18h das 19h sozinha.' },
+      { o_que: 'Nas Metas, cada setor ganhou o campo QTD CLB, para informar quantas pessoas trabalharam no setor naquele dia.',
+        como: 'Em Metas, digite o número no campo QTD CLB, ao lado do nome do setor, e clique em "Salvar" do setor. Só o PCP preenche. O líder continua lançando igual.' },
+      { o_que: 'Nas Metas, dá pra marcar qual item o setor está fazendo e em qual horário.',
+        como: 'Embaixo do nome do setor, clique em "Adicionar item", escreva o nome (os nomes já usados aparecem para escolher) e escolha "das" e "até". Se o setor trocar de item no dia, adicione outro item com o novo horário. Depois clique em "Salvar" do setor.' },
+      { o_que: 'Nova aba Dev Dashboard, ainda em teste, com a produtividade do setor: quanto produziu, quantas vezes bateu a meta, média produzida contra a média da meta, peças por pessoa por hora e números por item.',
+        como: 'No menu do Hora a Hora, abra "Dev Dashboard", escolha o setor e o período (esta semana, semana passada ou este mês). As abas com o selo DEV piscando estão em ajuste e os números podem mudar.' }
+    ]
+  },
+  {
     versao: '7.10',
     data: '09/12/2026',
     titulo: 'Segurança: várias ocorrências no mês e função do colaborador',
