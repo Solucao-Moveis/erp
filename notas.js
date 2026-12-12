@@ -18,8 +18,12 @@ window.SMERP_NOTAS = [
         como: 'No Apontamento, preencha a coluna 19h normalmente, como as outras horas. Na Metalurgia, a contagem do CODI já separa as 18h das 19h sozinha.' },
       { o_que: 'Nas Metas, cada setor ganhou o campo QTD CLB, para informar quantas pessoas trabalharam no setor naquele dia.',
         como: 'Em Metas, digite o número no campo QTD CLB, ao lado do nome do setor, e clique em "Salvar" do setor. Só o PCP preenche. O líder continua lançando igual.' },
-      { o_que: 'Nas Metas, dá pra marcar qual item o setor está fazendo e em qual horário.',
-        como: 'Embaixo do nome do setor, clique em "Adicionar item", escreva o nome (os nomes já usados aparecem para escolher) e escolha "das" e "até". Se o setor trocar de item no dia, adicione outro item com o novo horário. Depois clique em "Salvar" do setor.' },
+      { o_que: 'Nas Metas, dá pra marcar qual item o setor está fazendo e em qual horário. O item é escolhido de uma lista, para não ter o mesmo item escrito de jeitos diferentes.',
+        como: 'Embaixo do nome do setor, clique em "Adicionar item", clique em "Escolher item" e busque pelo código. Escolha "das" e "até". Se o setor trocar de item no dia, adicione outro item com o novo horário. Depois clique em "Salvar" do setor.' },
+      { o_que: 'Item novo é cadastrado uma vez só. Se já existir um parecido (por exemplo CJA-01 e "cja 1"), o sistema avisa e não deixa repetir.',
+        como: 'Na lista de itens, clique em "+ Novo item", digite o código e, se quiser, uma descrição, e clique em "Cadastrar". Se aparecer "Já existe...", clique em "Usar" para escolher o que já existe.' },
+      { o_que: 'Nova aba Itens, com a lista de itens cadastrados e quantas vezes cada um foi usado.',
+        como: 'No menu do Hora a Hora, abra "Itens". O administrador pode clicar em "Renomear" para corrigir o nome, ou em "Juntar" para passar tudo de um item duplicado para o certo.' },
       { o_que: 'Nova aba Dev Dashboard, ainda em teste, com a produtividade do setor: quanto produziu, quantas vezes bateu a meta, média produzida contra a média da meta, peças por pessoa por hora e números por item.',
         como: 'No menu do Hora a Hora, abra "Dev Dashboard", escolha o setor e o período (esta semana, semana passada ou este mês). As abas com o selo DEV piscando estão em ajuste e os números podem mudar.' }
     ]
