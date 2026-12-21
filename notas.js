@@ -10,6 +10,17 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.14',
+    data: '21/12/2026',
+    titulo: 'Hora a Hora: líder informa quantas pessoas trabalham antes de lançar',
+    mudancas: [
+      { o_que: 'Ao abrir o Apontamento, o líder tem que informar quantas pessoas estão trabalhando hoje em cada setor. Enquanto não preencher, o lançamento fica travado. Metalurgia e Solda não precisam.',
+        como: 'Quando abrir o Apontamento de manhã, aparece a tela "Antes de começar". Digite o número de pessoas de cada setor (na Montagem, uma para Cadeira e outra para Mesa) e clique em "Salvar e começar".' },
+      { o_que: 'Se mudar a quantidade de pessoas durante o dia, o líder pode corrigir. Toda correção fica registrada, com quem mudou e quando.',
+        como: 'No Apontamento, na faixa "Pessoas hoje", clique em "Corrigir", ajuste o número e clique em "Salvar".' }
+    ]
+  },
+  {
     versao: '7.13',
     data: '21/12/2026',
     titulo: 'Hora a Hora: expediente novo a partir de 21/12',
