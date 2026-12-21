@@ -10,6 +10,19 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.13',
+    data: '21/12/2026',
+    titulo: 'Hora a Hora: expediente novo a partir de 22/12',
+    mudancas: [
+      { o_que: 'O Hora a Hora segue o expediente novo: de segunda a quinta das 8h às 17h30, e sexta, sábado e domingo das 8h às 16h30. A hora extra vai até 18h30 (segunda a quinta) e até 17h30 (sexta em diante).',
+        como: 'No Apontamento, as colunas agora vão de 09h até 17h30 (ou 16h30 na sexta). A coluna 18h30 (ou 17h30 na sexta) é a hora extra. Os dias até 21/12 continuam com o horário antigo.' },
+      { o_que: 'Todas as horas têm a mesma meta. A última meia hora do dia tem metade da meta.',
+        como: 'O PCP continua digitando a meta do dia em Metas. O sistema divide sozinho pelas horas do dia. Com a hora extra ligada, a meta do dia não muda: ela só é dividida por mais horas.' },
+      { o_que: 'A sexta-feira agora também pode ter hora extra.',
+        como: 'Em Metas, escolha a data e ligue "Hora extra", igual aos outros dias.' }
+    ]
+  },
+  {
     versao: '7.12',
     data: '12/12/2026',
     titulo: 'BIP: mesmo produto mais de uma vez na Programação',
