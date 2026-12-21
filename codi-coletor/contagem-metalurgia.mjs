@@ -311,7 +311,7 @@ const lancado  = new Map();  // "machineId|dia|slot" → qtd já enviada
  */
 const SLOT_19H_DESDE = '2026-12-10';
 /**
- * Horário novo a partir de 22/12/2026 (igual ao NOVO_HORARIO_DESDE do app):
+ * Horário novo a partir de 21/12/2026 (igual ao NOVO_HORARIO_DESDE do app):
  * 8h-9h = slot 1 ... 11h-12h = slot 4; almoço (12h) entra no slot 5; 13h = 5 ... 16h = 8.
  * Seg a qui: 17h (17h-17h30 normal) = slot 9; 18h em diante = slot 10 (hora extra até 18h30).
  * Sexta e fim de semana: 16h = slot 8 (16h-16h30); 17h em diante = slot 9 (hora extra até 17h30).
@@ -319,7 +319,7 @@ const SLOT_19H_DESDE = '2026-12-10';
  * inteira para a meia hora final, mesmo que parte seja hora extra.
  * O que vier antes das 8h cai no slot 1.
  */
-const NOVO_HORARIO_DESDE = '2026-12-22';
+const NOVO_HORARIO_DESDE = '2026-12-21';
 function horaParaSlot(dia, hora) {
   const semana = new Date(`${dia}T12:00:00Z`).getUTCDay();
   const curto = semana === 5 || semana === 0 || semana === 6;
