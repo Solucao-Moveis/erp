@@ -19,7 +19,9 @@ window.SMERP_NOTAS = [
       { o_que: 'Se mudar a quantidade de pessoas durante o dia, o líder pode corrigir. Toda correção fica registrada, com quem mudou e quando.',
         como: 'No Apontamento, na faixa "Pessoas hoje", clique em "Corrigir", ajuste o número e clique em "Salvar".' },
       { o_que: 'No Apontamento, cada hora agora mostra o período, para não confundir: 8h–9h, 16h–17h, 17h–17h30 e 17h30–18h30 (hora extra).',
-        como: 'Lance a quantidade na caixa do período certo, como antes. Só o nome da hora mudou.' }
+        como: 'Lance a quantidade na caixa do período certo, como antes. Só o nome da hora mudou.' },
+      { o_que: 'O Painel do Diretor (Gerencial) segue o expediente novo nas horas do Hora a Hora. A meta do dia na TV agora é igual à do Hora a Hora, mesmo com hora extra ligada.',
+        como: 'Nada muda no uso: abra o Painel ou a TV normalmente. O esperado até agora e as barras por hora já usam o horário novo.' }
     ]
   },
   {
