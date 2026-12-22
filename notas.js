@@ -10,6 +10,21 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.22',
+    data: '22/12/2026',
+    titulo: 'Cronoanálise: capacidade do conjunto (quantos por dia e onde trava)',
+    mudancas: [
+      { o_que: 'A Cronoanálise ganhou a aba "Capacidade". Nela você monta um estudo de capacidade de um conjunto, com a meta de conjuntos por dia, o turno e os postos de cada linha (ex.: Mesa M1 a M8, Cadeira C1 a C5, Embaladeira).',
+        como: 'Abra a aba "Capacidade", clique em "Novo estudo", preencha o nome, a meta e o turno. Depois clique em "Adicionar posto" para cada posto.' },
+      { o_que: 'Cada posto usa o tempo de um estudo da cronoanálise (da Folha ou do histórico), ou um tempo informado à mão. Atividades feitas na ociosidade da linha podem ser marcadas para não limitar a linha.',
+        como: 'No cadastro do posto, busque o estudo pelo código, pela peça ou pela operação e clique nele. Se o conjunto foi escolhido no estudo, aparecem primeiro as peças dele.' },
+      { o_que: 'O sistema calcula quantos conjuntos saem por dia, qual posto é o gargalo de cada linha, quem limita o conjunto, quanto falta para a meta e quantas pessoas são necessárias contra as posicionadas.',
+        como: 'Veja os quadros do topo e a tabela por linha. O posto gargalo fica marcado em amarelo.' },
+      { o_que: 'Dá para simular: mudando as pessoas posicionadas, a conta refaz na hora.',
+        como: 'Na tabela de postos, troque o número da coluna "Posicionadas" e aperte Enter. Para levar o estudo, clique em "Excel".' }
+    ]
+  },
+  {
     versao: '7.21',
     data: '22/12/2026',
     titulo: 'Cronoanálise: estrutura do conjunto e o que falta medir',
