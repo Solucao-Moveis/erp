@@ -10,6 +10,15 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.16',
+    data: '22/12/2026',
+    titulo: 'Desenvolvimento: mover chamado não dá mais "permission denied"',
+    mudancas: [
+      { o_que: 'Com a página do Desenvolvimento aberta por muito tempo, mover um chamado no quadro dava o erro "permission denied". Agora o sistema renova o acesso sozinho antes de mover, salvar as datas ou excluir.',
+        como: 'Use o quadro normalmente. Se o acesso não puder ser renovado, aparece o aviso para atualizar a página (F5) e tentar de novo.' }
+    ]
+  },
+  {
     versao: '7.15',
     data: '22/12/2026',
     titulo: 'Cronoanálise: mínimo, máximo e meta de produção',

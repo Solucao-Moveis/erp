@@ -412,13 +412,28 @@
     moverCard(id, destino, null, null);
   }
 
+  // Ações do gestor (mover, datas, excluir): renova a sessão antes, igual ao envio.
+  // Sem isso, com a aba aberta há muito tempo o pedido ia como anônimo e o banco
+  // respondia "permission denied for function ...".
+  var MSG_SESSAO = 'Sua sessão expirou. Atualize a página (F5) ou abra o Desenvolvimento de novo pelo SMERP e tente outra vez.';
+  async function garantirSessao() {
+    if (await sessaoValida()) return true;
+    alert(MSG_SESSAO);
+    return false;
+  }
+  function msgErro(e, padrao) {
+    var msg = (e && e.message) || padrao;
+    return /permission denied|JWT/i.test(msg) ? MSG_SESSAO : msg;
+  }
+
   async function moverCard(id, coluna, dataPrevista, motivo) {
     try {
+      if (!(await garantirSessao())) { await renderQuadro(); return; }
       var res = await db().rpc('mover_solicitacao', { p_id: id, p_coluna: coluna, p_data_prevista: dataPrevista, p_motivo_recusa: motivo });
       if (res.error) throw res.error;
       await renderQuadro();
     } catch (e) {
-      alert((e && e.message) || 'Não foi possível mover o card.');
+      alert(msgErro(e, 'Não foi possível mover o card.'));
       console.error('[DEV] mover_solicitacao', e);
     }
   }
@@ -489,13 +504,14 @@
     var btn = $('dvd_del');
     btn.disabled = true; btn.textContent = 'Excluindo…';
     try {
+      if (!(await garantirSessao())) { btn.disabled = false; btn.textContent = 'Excluir chamado'; return; }
       var res = await db().rpc('deletar_solicitacao', { p_id: id });
       if (res.error) throw res.error;
       $('dvDetalhe').hidden = true;
       cacheQuadro = cacheQuadro.filter(function (s) { return s.id !== id; });
       drawQuadro();
     } catch (e) {
-      alert((e && e.message) || 'Não foi possível excluir o chamado.');
+      alert(msgErro(e, 'Não foi possível excluir o chamado.'));
       console.error('[DEV] deletar_solicitacao', e);
       btn.disabled = false; btn.textContent = 'Excluir chamado';
     }
@@ -506,6 +522,7 @@
     var prev = btn.textContent;
     btn.disabled = true; btn.textContent = 'Salvando…';
     try {
+      if (!(await garantirSessao())) { btn.disabled = false; btn.textContent = prev; return; }
       var res = await db().rpc('definir_datas', {
         p_id: id,
         p_data_inicio: fval('dvd_inicio') || null,
@@ -517,7 +534,7 @@
       btn.textContent = 'Salvo!';
       setTimeout(function () { drawQuadro(); }, 400);
     } catch (e) {
-      alert((e && e.message) || 'Não foi possível salvar as datas.');
+      alert(msgErro(e, 'Não foi possível salvar as datas.'));
       console.error('[DEV] definir_datas', e);
       btn.disabled = false; btn.textContent = prev;
     }
