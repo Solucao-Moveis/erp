@@ -10,6 +10,21 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.20',
+    data: '22/12/2026',
+    titulo: 'Cronoanálise: metas das medições antigas, separação por setor e correção de folha',
+    mudancas: [
+      { o_que: 'A aba Metas agora mostra também as metas calculadas das medições antigas (planilhas importadas). Elas aparecem com a etiqueta "Histórico", o período medido e quantas leituras ficaram fora da curva. Quando a peça ganha uma Folha nova, vale a da Folha.',
+        como: 'Abra a aba Metas. Para ver só um tipo, use o filtro "Folha + histórico", "Só Folha" ou "Só histórico".' },
+      { o_que: 'As metas aparecem separadas por setor: Metalurgia, Solda, Tratamento, Pintura, Montagem e os outros.',
+        como: 'Na aba Metas, role a lista para ver cada setor, ou escolha um setor no filtro "Todos os setores".' },
+      { o_que: 'Dá para corrigir uma folha já salva quando houve erro na hora de lançar. As medições e a meta daquela folha são trocadas pelas corrigidas.',
+        como: 'Na aba Salvos, clique em "Editar" na folha. Ela abre na Folha de Apontamentos com uma faixa amarela. Corrija e clique em "Salvar correção". Para desistir, clique em "Cancelar correção".' },
+      { o_que: 'O turno padrão dos postos passou a ser de 8,5 horas (7h30 às 17h, com 1 hora de almoço). A Folha ganhou a opção "8,5 horas".',
+        como: 'Ao escolher o equipamento, a Folha já usa o turno do posto. Para mudar o turno de um posto, edite o posto na tela Máquinas / Recursos.' }
+    ]
+  },
+  {
     versao: '7.19',
     data: '22/12/2026',
     titulo: 'Cronoanálise: Painel do item',
