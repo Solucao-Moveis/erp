@@ -10,6 +10,29 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.18',
+    data: '22/12/2026',
+    titulo: 'Cronoanálise: confiabilidade do estudo e meta por pessoa',
+    mudancas: [
+      { o_que: 'A Folha de Apontamentos tem o campo "Pessoas no posto" e a opção "Trabalho em dupla". Os dois vêm do cadastro do equipamento.',
+        como: 'Escolha o equipamento: as pessoas aparecem sozinhas. Se no dia tiver outra quantidade, troque o número antes de salvar. O tempo cronometrado é sempre do posto inteiro.' },
+      { o_que: 'Com 5 medições ou mais, o sistema descarta sozinho a leitura muito fora da curva. Ela fica riscada como "Atípico (automático)".',
+        como: 'Se a leitura estiver certa, clique em "Manter" e ela volta a contar. Para deixar o sistema descartar de novo, clique em "mantida".' },
+      { o_que: 'Ao descartar uma medição à mão, agora você escolhe o tipo: Interferência ou Atípico.',
+        como: 'Clique em "Descartar", escolha o tipo e escreva o motivo (obrigatório).' },
+      { o_que: 'Cada peça mostra se o estudo é confiável: a porcentagem de confiança, quantas medições faltam e a classificação (Insuficiente, Não confiável, Padrão fechado, Boa, Média ou Baixa).',
+        como: 'Veja o quadro "Meta de produção" abaixo da tabela. Se aparecer "faltam X", faça mais medições daquela peça.' },
+      { o_que: 'A meta aparece para o posto inteiro e para cada pessoa (ou dupla).',
+        como: 'No quadro da meta, o cartão "Meta por pessoa" mostra a meta do posto dividida pelas pessoas.' },
+      { o_que: 'Dá para saber quantas pessoas são necessárias para bater uma meta do dia.',
+        como: 'No cartão "Pessoas para uma meta do dia", digite a quantidade (ex.: 1200). Aparece quantas pessoas o posto precisa.' },
+      { o_que: 'O quadro mostra a menor e a maior medição, com a linha, o operador e a observação que explica o tempo.',
+        como: 'Escreva na coluna Observação o que aconteceu na medição (ex.: "andou mais para pegar peça"). Se faltar, aparece "sem observação".' },
+      { o_que: 'PDF, Excel, Word, a aba Metas e o Caderno agora mostram as pessoas, a meta por pessoa, a confiabilidade e a classificação.',
+        como: 'Use os botões e as abas como antes.' }
+    ]
+  },
+  {
     versao: '7.17',
     data: '22/12/2026',
     titulo: 'Cronoanálise: cadastro de postos de trabalho',
