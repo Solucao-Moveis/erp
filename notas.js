@@ -10,6 +10,21 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.21',
+    data: '22/12/2026',
+    titulo: 'Cronoanálise: estrutura do conjunto e o que falta medir',
+    mudancas: [
+      { o_que: 'A Cronoanálise ganhou a aba "Estrutura". Ela mostra a estrutura do conjunto (vinda do Forwood) nível por nível e, em cada item, o setor e a situação da medição: Medido suficiente, Medido insuficiente, Sem medição ou Comprado (fora do estudo).',
+        como: 'Abra a aba "Estrutura", busque o conjunto pelo código ou pelo nome e escolha na lista. Só aparecem os conjuntos que já passaram por lotes.' },
+      { o_que: 'Em cada item aparece o melhor estudo, que é o mais confiável entre a Folha e o histórico, com a operação, o equipamento, as peças por hora e a meta por dia.',
+        como: 'Veja a coluna "Melhor estudo". O ícone ao lado do código abre o Painel do item.' },
+      { o_que: 'No topo aparece quantos itens fabricados o conjunto tem, quantos já estão medidos e quanto falta medir em cada setor.',
+        como: 'Clique no setor em "Falta medir por setor" para ver só os itens que faltam nele. Para levar a lista, clique em "Excel".' },
+      { o_que: 'As leituras da Folha lançadas antes de existir a meta agora entram nas metas do histórico.',
+        como: 'Na aba Metas, essas peças aparecem com a etiqueta "Histórico".' }
+    ]
+  },
+  {
     versao: '7.20',
     data: '22/12/2026',
     titulo: 'Cronoanálise: metas das medições antigas, separação por setor e correção de folha',
