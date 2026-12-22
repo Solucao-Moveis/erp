@@ -10,6 +10,31 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.15',
+    data: '22/12/2026',
+    titulo: 'Cronoanálise: mínimo, máximo e meta de produção',
+    mudancas: [
+      { o_que: 'A Folha de Apontamentos agora mostra, para cada peça, a meta mínima (do tempo mais lento), a meta padrão (do tempo médio) e a meta máxima (do tempo mais rápido), em peças por hora e por dia.',
+        como: 'Preencha a folha como sempre. Logo abaixo da tabela aparece o quadro "Meta de produção" de cada código de peça, atualizado a cada linha.' },
+      { o_que: 'A medição mais rápida fica marcada como MÍN (verde) e a mais lenta como MÁX (vermelho).',
+        como: 'Olhe a coluna "Situação" da folha.' },
+      { o_que: 'Dá para descartar uma medição que saiu fora do normal (ex.: parada para abastecer). Ela fica riscada na folha, mas não entra nas contas.',
+        como: 'Na linha, clique em "Descartar" e escreva o motivo (obrigatório). Para voltar a valer, clique na setinha ao lado do motivo.' },
+      { o_que: 'Quando o tempo varia mais de 30% entre a medição mais rápida e a mais lenta, aparece o alerta "Processo instável". Na Solda, Montagem, Dobradeiras EMT e BLM e na OMP, o alerta fica em vermelho.',
+        como: 'O alerta aparece sozinho no quadro da meta. Verifique abastecimento, método ou se alguma medição saiu fora do padrão.' },
+      { o_que: 'O quadro da meta mostra quantas medições já foram feitas e quantas ainda faltam (Nº Rep.).',
+        como: 'Veja o cartão "Válidas × Nº Rep.". Se aparecer "faltam X medições", continue medindo.' },
+      { o_que: 'Dá para conferir o que foi produzido no dia contra a meta, com cores: vermelho (abaixo do mínimo), amarelo (entre o mínimo e o padrão), verde (na meta) e azul (acima do máximo: conferir o apontamento).',
+        como: 'No quadro da meta ou na aba nova "Metas", digite as peças produzidas no dia no campo "Realizado". A cor aparece na hora.' },
+      { o_que: 'Ao salvar a folha, a meta de cada peça fica gravada com a data e quem mediu. A aba nova "Metas" mostra a meta mais recente de cada peça, operação e equipamento.',
+        como: 'Na Cronoanálise, abra a aba "Metas" e use a busca para achar a peça.' },
+      { o_que: 'A folha avisa quando a operação escolhida nunca foi medida naquele equipamento.',
+        como: 'Se aparecer o aviso amarelo "Operação e equipamento não combinam?", confira se escolheu a operação e o equipamento certos.' },
+      { o_que: 'PDF, Excel e Word da folha agora saem com a coluna "Situação" e a tabela de metas. O Excel tem uma aba "Metas".',
+        como: 'Use os botões PDF, Excel ou Word como antes.' }
+    ]
+  },
+  {
     versao: '7.14',
     data: '21/12/2026',
     titulo: 'Hora a Hora: líder informa quantas pessoas trabalham antes de lançar',
