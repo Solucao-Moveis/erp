@@ -10,6 +10,27 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.19',
+    data: '22/12/2026',
+    titulo: 'Cronoanálise: Painel do item',
+    mudancas: [
+      { o_que: 'A Cronoanálise ganhou a aba "Painel do item". Ela junta todas as Folhas de Apontamentos salvas de uma peça num posto e mostra o tempo padrão, a confiabilidade, a meta do posto e a meta por pessoa.',
+        como: 'Abra a aba "Painel do item", digite o código da peça e escolha o posto. Se a peça tiver mais de uma operação naquele posto, escolha a operação.' },
+      { o_que: 'O painel escreve sozinho uma explicação de como chegou na meta: quantas leituras, quantas foram descartadas e por quê, a média, quantas medições faltam e a meta final.',
+        como: 'Leia o quadro "Explicação do estudo". Ele também sai no PDF.' },
+      { o_que: 'O painel mostra o gráfico de todas as leituras com a faixa aceita, o histórico de cada folha salva, a menor e a maior medição e, quando 2 ou mais operadores mediram a peça, uma tabela por operador. Nesse caso cada operador pesa igual no tempo padrão.',
+        como: 'Role a tela do painel para ver cada parte.' },
+      { o_que: 'O painel compara o tempo medido com o tempo cadastrado no CODI.',
+        como: 'Veja a tabela "Comparação com o cadastro de performance do CODI". Acima de 100% quer dizer que o posto produz mais do que o CODI espera.' },
+      { o_que: 'Folhas com quantidades diferentes de pessoas no posto viram estudos separados, porque o tempo é do posto inteiro. As medições antigas das planilhas aparecem só para comparar.',
+        como: 'Use o campo "Pessoas no posto" do painel para trocar de estudo.' },
+      { o_que: 'O Resumo por item × máquina ganhou as colunas Pessoas, Meta do posto por dia, Menor e maior tempo, Confiabilidade e Faltam.',
+        como: 'Na aba Resumo, clique no ícone no fim da linha para abrir o Painel do item daquela peça. Na aba Metas, o mesmo ícone fica ao lado do código.' },
+      { o_que: 'O Painel do item pode ser exportado em PDF.',
+        como: 'No painel, clique em "PDF".' }
+    ]
+  },
+  {
     versao: '7.18',
     data: '22/12/2026',
     titulo: 'Cronoanálise: confiabilidade do estudo e meta por pessoa',
