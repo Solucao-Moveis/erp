@@ -10,6 +10,29 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.23',
+    data: '22/12/2026',
+    titulo: 'Cronoanálise / PCP: capacitação por experiência',
+    mudancas: [
+      { o_que: 'Novo menu "Capacitação" no PCP. Ele mostra, por setor, quantas pessoas são necessárias, quantas estão cadastradas, o saldo e quantas estão em cada nível de experiência (Novato, Em desenvolvimento, Experiente, Sênior e Master).',
+        como: 'No menu do lado, clique em "Capacitação". A primeira aba é o "Painel por setor".' },
+      { o_que: 'O nível sai sozinho pelo tempo de casa, a partir da data de admissão. Quem não tem a data aparece como "Falta admissão". A maioria das datas já veio do cadastro do RH.',
+        como: 'Na aba "Equipe", clique no lápis da pessoa para completar o vínculo, o setor, as máquinas que ela opera, a admissão, a função, o líder e o turno.' },
+      { o_que: 'Free lances e chapas ficam em uma tela separada e não entram no quadro CLT. A experiência deles conta por dias trabalhados (22 dias valem 1 mês).',
+        como: 'Abra a aba "Free lances e chapas" e preencha os dias trabalhados de cada um.' },
+      { o_que: 'Os setores e as máquinas / postos de cada setor (com código, centro de custo e pessoas necessárias) agora são um cadastro que dá para mudar na tela.',
+        como: 'Abra a aba "Setores e postos". Use o lápis para editar ou "Posto" para criar um novo.' },
+      { o_que: 'O líder dá uma nota técnica de 0 a 4 para cada pessoa em cada máquina. Fica guardado quem avaliou, quando e o histórico. Pode ensinar quem tem 6 meses ou mais de casa e nota 3 ou 4 naquela máquina. As notas só aparecem para o líder, o PCP e o admin.',
+        como: 'Abra a aba "Notas técnicas", escolha o setor e clique na célula da pessoa com a máquina. A linha de cima avisa as máquinas que dependem de uma pessoa só.' },
+      { o_que: 'O sistema sugere um instrutor para cada novato (mesma máquina, depois mesmo setor, depois mesmo turno), com no máximo 2 aprendizes por instrutor, e acompanha o treino em 4 etapas.',
+        como: 'Abra a aba "Duplas", confira ou troque o instrutor sugerido e clique em "Confirmar dupla". Depois avance as etapas: observa, faz com ajuda, faz com conferência e faz sozinho.' },
+      { o_que: 'Novo banco "Como resolver": o instrutor registra o problema, os sinais, a causa, o que verificar primeiro, a ação e quando parar e chamar o líder, com foto ou vídeo. Só aparece para todos depois que o líder aprova. Se mexer em parâmetro de máquina ou segurança, precisa também da aprovação da engenharia ou da segurança.',
+        como: 'Abra a aba "Como resolver" e clique em "Nova solução". Para achar uma solução, busque pela máquina ou pelo problema. Funciona no celular.' },
+      { o_que: 'A Cronoanálise ganhou a aba "Por experiência": tempo por máquina e por nível, comparando sempre a mesma peça e a mesma operação. Com menos de 5 medições aparece "amostra insuficiente". Serve para indicar treinamento, nunca para punição.',
+        como: 'Na Cronoanálise, abra "Por experiência" e use os filtros (período, setor, máquinas, colaborador, nível, vínculo, turno e peça). O Excel e o PDF saem com os mesmos filtros.' }
+    ]
+  },
+  {
     versao: '7.22',
     data: '22/12/2026',
     titulo: 'Cronoanálise: capacidade do conjunto (quantos por dia e onde trava)',
