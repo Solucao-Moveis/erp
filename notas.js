@@ -17,7 +17,9 @@ window.SMERP_NOTAS = [
       { o_que: 'Ao abrir o Apontamento, o líder tem que informar quantas pessoas estão trabalhando hoje em cada setor. Enquanto não preencher, o lançamento fica travado. Metalurgia e Solda não precisam.',
         como: 'Quando abrir o Apontamento de manhã, aparece a tela "Antes de começar". Digite o número de pessoas de cada setor (na Montagem, uma para Cadeira e outra para Mesa) e clique em "Salvar e começar".' },
       { o_que: 'Se mudar a quantidade de pessoas durante o dia, o líder pode corrigir. Toda correção fica registrada, com quem mudou e quando.',
-        como: 'No Apontamento, na faixa "Pessoas hoje", clique em "Corrigir", ajuste o número e clique em "Salvar".' }
+        como: 'No Apontamento, na faixa "Pessoas hoje", clique em "Corrigir", ajuste o número e clique em "Salvar".' },
+      { o_que: 'No Apontamento, cada hora agora mostra o período, para não confundir: 8h–9h, 16h–17h, 17h–17h30 e 17h30–18h30 (hora extra).',
+        como: 'Lance a quantidade na caixa do período certo, como antes. Só o nome da hora mudou.' }
     ]
   },
   {
