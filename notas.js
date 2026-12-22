@@ -10,6 +10,21 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.17',
+    data: '22/12/2026',
+    titulo: 'Cronoanálise: cadastro de postos de trabalho',
+    mudancas: [
+      { o_que: 'Cada máquina ou posto agora tem os dados de posto de trabalho: se é máquina ou posto manual, o processo, quantas pessoas trabalham (mínimo e máximo), se é em dupla, as horas por turno e as operações que ele faz.',
+        como: 'No PCP, abra Máquinas / Recursos, clique em "Editar" na máquina e preencha a parte "Posto de trabalho (Cronoanálise)". Depois clique em Salvar.' },
+      { o_que: 'Para marcar as operações do posto, dá pra ver o que já foi medido naquela máquina.',
+        como: 'No mesmo formulário, clique em "Sugerir do histórico". Aparecem as operações com a quantidade de medições. Clique nas certas para marcar. Atenção: o histórico tem lançamentos errados, então confira antes.' },
+      { o_que: 'Na Folha de Apontamentos, se a operação escolhida não estiver entre as operações do posto, aparece um aviso amarelo mostrando o que aquele posto faz.',
+        como: 'Escolha a operação e o equipamento como sempre. Se aparecer o aviso, confira se escolheu certo. O aviso não impede de salvar.' },
+      { o_que: 'O cartão de cada máquina mostra o tipo, o processo, as pessoas, as horas por turno e quantas operações tem. Quando não tem nenhuma, aparece "sem operações" em amarelo.',
+        como: 'Basta abrir Máquinas / Recursos.' }
+    ]
+  },
+  {
     versao: '7.16',
     data: '22/12/2026',
     titulo: 'Desenvolvimento: mover chamado não dá mais "permission denied"',
