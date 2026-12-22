@@ -134,7 +134,31 @@ window.SMERP_NOTAS = [
     ]
   },
   {
-    versao: '7.07',
+    versao: '7.07.3',
+    data: '04/12/2026',
+    titulo: 'Manutenção: criar novas categorias de falha',
+    mudancas: [
+      { o_que: 'Ao fechar uma OS, dá pra criar uma categoria de falha nova quando nenhuma das existentes serve.',
+        como: 'No campo "Categoria da falha", escolha "+ Nova categoria" no fim da lista, digite o nome e clique em "Criar e usar". A categoria já fica marcada na OS. Técnicos de manutenção e admin podem criar.' },
+      { o_que: 'O admin ganhou a tela "Categorias de falha" para renomear ou desativar categorias.',
+        como: 'Em Ordens de Serviço, clique em "Categorias de falha" (ao lado de "Abrir OS"). Mude o nome e clique em Salvar, ou desligue a chave para desativar. A desativada some do menu, mas as OS antigas e os indicadores continuam com ela.' },
+      { o_que: 'As categorias novas entram sozinhas no Pareto de Falhas e no detalhe dos técnicos.',
+        como: 'Não precisa fazer nada. Assim que uma OS for fechada com a categoria nova, ela aparece nos Indicadores.' }
+    ]
+  },
+  {
+    versao: '7.07.2',
+    data: '04/12/2026',
+    titulo: 'Manutenção: detalhe de cada técnico nos indicadores',
+    mudancas: [
+      { o_que: 'Na aba "Por Técnico" dos Indicadores, clicar no nome de um técnico abre o detalhe dele logo abaixo.',
+        como: 'Clique na linha do técnico na tabela "Tempo médio de reparo por técnico". Para voltar a ver todos, clique de novo na linha ou em "Voltar para todos".' },
+      { o_que: 'O detalhe mostra as 10 OS mais demoradas do técnico, as máquinas onde ele mais gastou tempo, o tempo dele em cada tipo de falha comparado com a equipe e quantas OS caíram em cada faixa de tempo.',
+        como: 'Clique numa das OS mais demoradas para ver o problema, o diagnóstico, o serviço executado e as peças usadas. Tempo em verde está dentro da meta, em vermelho passou.' }
+    ]
+  },
+  {
+    versao: '7.07.1',
     data: '04/12/2026',
     titulo: 'Manutenção: indicadores por técnico',
     mudancas: [
@@ -147,7 +171,7 @@ window.SMERP_NOTAS = [
     ]
   },
   {
-    versao: '7.06',
+    versao: '7.07',
     data: '03/12/2026',
     titulo: 'BIP: cadastrar produto novo na Programação e excluir cadastros',
     mudancas: [
@@ -160,7 +184,7 @@ window.SMERP_NOTAS = [
     ]
   },
   {
-    versao: '7.05',
+    versao: '7.06',
     data: '03/12/2026',
     titulo: 'Segurança: novos pontos a partir de novembro e líder de cada mês',
     resumo: 'Na Liderança, todos os itens passam a valer 10 pontos a partir de novembro/2026. O item da CIPA mudou de nome. O painel agora mostra o líder de cada mês, então trocar o líder não muda mais o histórico.',
@@ -183,7 +207,7 @@ window.SMERP_NOTAS = [
     ],
   },
   {
-    versao: '7.04',
+    versao: '7.05',
     data: '02/12/2026',
     titulo: 'BIP: aba Programação (quanto cabe no caminhão)',
     resumo: 'A conta de m³ que era feita na planilha agora está no BIP. Dá para simular a carga, ver quanto ocupa do caminhão e, se quiser, já fechar o carregamento dali.',
@@ -202,6 +226,29 @@ window.SMERP_NOTAS = [
         app: 'BIP: Medidas das embalagens',
         o_que: 'As medidas de cada pacote (altura, largura, comprimento e unidades por pacote) vieram da planilha de cálculo de m³. Os produtos que ainda não têm medida ficam marcados.',
         como: 'Na Programação, abra "Medidas das embalagens". Marque "Só sem medida" para ver o que falta, clique em "Editar" e preencha as medidas em metros (pode usar vírgula). Na simulação, um produto sem medida aparece com aviso e o link "cadastrar medida".',
+      },
+    ],
+  },
+  {
+    versao: '7.04',
+    data: '02/12/2026',
+    titulo: 'Desenvolvimento: solicitação não se perde mais',
+    resumo: 'Quem demorava escrevendo uma solicitação recebia um erro na hora de enviar e perdia o texto. Agora o texto fica guardado e a tela explica o que fazer.',
+    mudancas: [
+      {
+        app: 'Desenvolvimento: texto guardado enquanto você escreve',
+        o_que: 'O que você digita em Nova solicitação fica guardado sozinho. Se fechar ou recarregar a página, o texto volta.',
+        como: 'Não precisa fazer nada. Abra Nova solicitação e os campos voltam preenchidos com o que você estava escrevendo. Depois que a solicitação é enviada, o rascunho é apagado.',
+      },
+      {
+        app: 'Desenvolvimento: aviso de login vencido',
+        o_que: 'Se a página ficou aberta muito tempo e o login venceu, aparece o aviso "Sua sessão expirou" no lugar do erro em inglês.',
+        como: 'Quando aparecer o aviso, volte ao SMERP e abra o Desenvolvimento de novo. O texto vai estar lá; é só colar os prints outra vez e clicar em Enviar solicitação.',
+      },
+      {
+        app: 'Desenvolvimento: prints aparecem e textos maiores',
+        o_que: 'As miniaturas dos prints colados agora aparecem certinho (antes ficavam quebradas). Os campos de texto aceitam até 20 mil caracteres.',
+        como: 'Cole o print com Ctrl+V ou arraste a imagem; a miniatura aparece embaixo. Se algum campo passar do limite, a tela avisa qual é antes de enviar.',
       },
     ],
   },

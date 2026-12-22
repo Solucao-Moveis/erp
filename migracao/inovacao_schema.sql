@@ -59,9 +59,9 @@ create table if not exists inovacao.solicitacoes (
   id               uuid primary key default gen_random_uuid(),
 
   titulo           text not null check (length(btrim(titulo))     between 1 and 160),
-  o_que_quer       text not null check (length(btrim(o_que_quer)) between 1 and 4000),
-  como_quer        text not null check (length(btrim(como_quer))  between 1 and 4000),
-  finalidade       text not null check (length(btrim(finalidade)) between 1 and 4000),
+  o_que_quer       text not null check (length(btrim(o_que_quer)) between 1 and 20000),
+  como_quer        text not null check (length(btrim(como_quer))  between 1 and 20000),
+  finalidade       text not null check (length(btrim(finalidade)) between 1 and 20000),
   anexos           jsonb not null default '[]', -- [{path,name}] — opcional (print/tela)
 
   coluna           inovacao.status_coluna not null default 'solicitacao',
