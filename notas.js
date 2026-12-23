@@ -10,6 +10,21 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.24',
+    data: '23/12/2026',
+    titulo: 'Cronoanálise: estudo que continua entre folhas e Painel do item completo',
+    mudancas: [
+      { o_que: 'Quando o estudo pede mais medições, a folha nova continua o estudo das folhas já salvas da mesma peça.',
+        como: 'Na Folha de Apontamentos, escolha a mesma peça, operação, posto e pessoas no posto. Aparece marcado "Continuar o estudo das folhas anteriores": as leituras se somam até o padrão fechar, e a meta gravada é a do estudo todo. Desmarque para ver só a folha.' },
+      { o_que: 'O Painel do item agora mostra o bloco completo de meta, igual ao da Folha.',
+        como: 'Na Cronoanálise, aba Painel do item, escolha a peça e o posto. Aparecem as metas mínima, padrão e máxima, tempos, variação, confiabilidade, meta por pessoa, pessoas para a meta do dia, menor e maior medição e o campo para conferir o realizado.' },
+      { o_que: 'O Painel do item voltou a encontrar as folhas salvas.',
+        como: 'Antes ele podia aparecer vazio mesmo com folhas salvas. Agora busca todas as folhas da peça no posto escolhido.' },
+      { o_que: 'A mesma folha não pode mais ser salva duas vezes.',
+        como: 'Se você tentar salvar uma folha com as mesmas leituras de outra já salva, o sistema avisa quando ela foi salva. Para corrigir uma folha, use "Editar" na aba Salvos. Folhas repetidas antigas contam uma vez só no estudo.' },
+    ],
+  },
+  {
     versao: '7.23',
     data: '22/12/2026',
     titulo: 'Cronoanálise / PCP: capacitação por experiência',
