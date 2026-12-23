@@ -10,6 +10,25 @@
    ============================================================ */
 window.SMERP_NOTAS = [
   {
+    versao: '7.25',
+    data: '23/12/2026',
+    titulo: 'PCP: nova aba CODI, Produção do dia',
+    mudancas: [
+      { o_que: 'A aba CODI do PCP agora lê os relatórios do CODI e mostra a eficiência de cada máquina e setor no dia.',
+        como: 'No PCP, abra CODI e clique em "Inserir relatórios". Escolha de uma vez os PDFs ou Excel de "Produção por hora por item" e "Histórico de paradas" do dia. Confira a prévia e clique em "Salvar no histórico". Importar os mesmos arquivos de novo não muda os números.' },
+      { o_que: 'Resumo por setor com o que fez a eficiência cair: parada, ritmo ou falta de item apontado.',
+        como: 'Na aba "Resumo e setores" aparece a barra de cada setor e os 3 motivos que mais pesaram. Abaixo, a tabela por máquina. Dá para baixar em Excel ou PDF.' },
+      { o_que: 'Gantt do dia com as paradas e os itens de cada máquina.',
+        como: 'Na aba "Gantt", escolha 7h às 19h ou 24 horas. Toque num bloco para ver o item, o horário, as peças, o padrão e o motivo da parada.' },
+      { o_que: 'Comparação do ritmo com a cronoanálise e com o padrão cadastrado no CODI.',
+        como: 'Na aba "Cronoanálise" cada item mostra quanto ficou acima ou abaixo do padrão e se o cadastro do CODI está Coerente, em Atenção ou para Revisar.' },
+      { o_que: 'Paradas com o item afetado e as peças que deixaram de sair.',
+        como: 'Na aba "Paradas" aparece o resumo por motivo e a lista uma a uma. O PCP pode corrigir o motivo pelo lápis; o motivo original do CODI fica guardado.' },
+      { o_que: 'Onde a peça sai mais rápido, comparando só máquinas da mesma operação.',
+        como: 'Na aba "Item por máquina", digite o código da peça. Na solda manual não tem ranking: cada box é comparado com a faixa das cronoanálises dos boxes.' },
+    ],
+  },
+  {
     versao: '7.24',
     data: '23/12/2026',
     titulo: 'Cronoanálise: estudo que continua entre folhas e Painel do item completo',
